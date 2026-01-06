@@ -1,0 +1,28 @@
+<html>
+    <head>
+       <title>
+        p23
+       </title>
+    </head>
+   
+<body>
+    <h1>p23</h1>
+    <p id="demo">
+
+    </p>
+    <script>
+        function display(some) {
+            document.getElementById("demo").innerHTML = some;
+        }
+        function calculate(num1, num2, myCallback) {
+            let sum = num1 + num2;
+            myCallback(sum);
+
+        }
+        calculate(5, 10, display);
+    </script>
+</body>
+
+
+
+</html>
